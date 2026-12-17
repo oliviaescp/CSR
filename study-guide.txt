@@ -1,0 +1,1552 @@
+ ESCP BUSINESS SCHOOL | CS31 | FINAL EXAM 2026
+
+
+
+
+CSR & Business Ethics
+Exam Study Guide
+Every topic on the official CS31 study guide, session by session
+Built from your study sheet: one section per bullet point, with plain-language explanations,
+                                                                                                    🌍
+examples and exam tips.
+
+
+
+  🧾 The exam                                                    🔎 For every term, ask
+  30 MCQs + 10 MCQs on a case you get in the                    What does it refer to? Is it a theory, a concept
+  exam. Each is worth 0.5 points: 20 points in                  or a case? What are the key facts? How do I
+  total (50% of your grade), 90 minutes, on                     apply it to a business situation? Which other
+  paper: bring a pencil! Everything from the                    terms are linked to it, and did it come up in
+  slides, Blackboard, the textbook, videos and                  more than one session?
+  class can be asked (except the Week 11
+  simulation and, for Berlin students, the
+  Edpuzzle videos).
+
+ 🎯 Exam tip     ⚠️ Trap    💡 In plain words            📌 Example / case               📝 Mock exam   🔗 Theory link
+
+
+
+
+                              CSR & Business Ethics · Exam Study Guide 2026 — page 1 / 37
+What's inside 🗺
+✏️ Exam    preparation
+   Format, answer-sheet rules, pacing, MCQ and case tips, worked example, test yourself
+
+       Session 1: Introduction
+01
+       Social responsibilities, TBL, Carroll, approaches, spheres, traditional vs contemporary, ethics vs law
+
+       Session 2: Stakeholders
+02
+       Theories of the firm, stakeholder analysis, salience, Friedman and critics, citizenship and accountability
+
+       Session 3: Descriptive Ethical Theories
+03
+       Rest, moral intensity, influences, Asch, Milgram, power, moral development, whistleblowing
+
+       Session 4: Ethical Theories
+04
+       Morality vs ethics, absolutism/relativism, egoism, utilitarianism, Kant, rights and justice, Rousseau, Rawls, virtue, care, prism
+
+
+05
+       Session 5: Shareholders
+       Shareholders as stakeholders, corporate governance, principal–agent theory, financial markets
+
+       Session 6: Employees
+06
+       Rights and representation, fair pay, Maslow, discrimination, justice, migrants, modern slavery
+
+       Session 7: Consumption, Social Innovation
+07
+       Caveat emptor, safety, marketing ethics, exclusion, inclusive marketing, deception, microcredit, sovereignty, vulnerability
+
+       Session 8: Suppliers and the Supply Chain
+08
+       Suppliers and competitors, gifts and bribes, power, responsibility, ethical sourcing, responsible consumption, circular economy
+
+       Session 9: Civil Society and Social Entrepreneurship
+09
+       Who CSOs are, how they operate, their power, social licence, activism, social enterprises and their tensions
+
+
+10
+       Session 10: Government as a Stakeholder
+       Imperative vs private regulation, lobbying, intervention, corruption, transparency and accountability
+
+
+11
+       Session 11: Simulation
+       Not included in the exam
+
+       Session 12: Ethics Management
+12
+       Ethics programmes, leadership (virtue ethics), reporting channels, enforcement and accountability
+
+       Case keyword finder
+★
+       If the case says… think…
+
+
+
+
+                                             CSR & Business Ethics · Exam Study Guide 2026 — page 2 / 37
+   Exam preparation: how the exam works
+   From the "Exam preparation 2026" presentation and the official study guide
+
+
+
+ 🧾 Format                                                                 ✏️ Answer sheet rules
+ 90 minutes · 40 MCQs (paper). 30 on course content                       Write your name and student number on the exam and the
+ (lectures, textbook, videos, readings) + 10 on a case                    MCQ sheet. Bring a pencil and eraser: you get one sheet
+ study. Each = 0.5 points → 20 points, 50% of your grade.                 only. Two bubbles filled = 0. Not clearly machine-
+ No negative scoring; only ONE right answer.                              readable = 0. Use a pen only for the final answer.
+
+ Pacing (90 min)                      Time                              How
+
+ 30 course questions                  50 min                            ≈ 1 min 40 s each. Don't know? Educated guess and move on
+ Case + its 10 questions              30 min                            Read the case carefully first
+ Checking the answer sheet            10 min                            One bubble per question, clearly filled
+
+
+MCQ tips
+  Try to answer before you look at the options.
+  Cross out clearly wrong options in the exam booklet as you go.
+  Read all options before choosing.
+  No negative marking → never leave a blank; make an educated guess.
+
+Case-study tips
+1. Understand the company background, the main ethical issue and the key stakeholders (Sessions 2 and 5–10).
+2. Identify the CSR dimensions: economic, legal, ethical, philanthropic (Carroll, 1.3).
+3. Connect the case to course theories (keyword finder at the end).
+4. Watch for trade-offs: short-term profit vs long-term responsibility, image vs action.
+5. Focus on the ethical reasoning behind decisions, not just the facts. Read the questions carefully.
+
+ 📝 WORKED EXAMPLE FROM THE PRESENTATION
+ A retailer learns that workers at a supplier face a safety risk. The supplier complies with local law. The retailer still
+ requires safer conditions because it believes it has a duty to protect the people who make its products. Which
+ responsibility in Carroll's pyramid best explains the retailer's stated reason? A. Economic · B. Legal · C. Ethical · D.
+ Philanthropic. Answer: C, Ethical. Going beyond what the law requires (the supplier is already legal) out of a sense of
+ duty and fairness = expected by society. It's not philanthropic (not a voluntary donation or community gift), not legal
+ (the law is already met), not economic (no profit reason given). The key words are "stated reason" + "duty".
+
+
+Test yourself (from the presentation)
+ Can I…                                      Example
+
+ Explain a concept in my own words?          What makes an ethical claim descriptive or normative? (3.1)
+ Distinguish two concepts I might            Ethical vs philanthropic responsibility in Carroll's pyramid (1.3)
+ confuse?
+ Recognise a theory from someone's           Two managers back the same decision for different reasons: which theory fits
+ reasoning?                                  each? (4.11)
+
+
+
+
+                                         CSR & Business Ethics · Exam Study Guide 2026 — page 3 / 37
+ Commonly confused pairs                     The difference
+
+ Ethical vs philanthropic (Carroll)          Expected (fairness beyond the law) vs desired (voluntary giving)
+ Normative vs descriptive                    What ought to happen vs what actually happens
+ Asch vs Milgram                             Conformity to a group vs obedience to authority
+ Egoism vs utilitarianism                    My long-term good vs the greatest total good
+ Kant vs rights theory                       Duties from reason vs duties from pre-existing rights
+ Distributive vs procedural justice          Fair outcomes vs fair processes
+ Activism vs SRI screening                   Influencing a firm vs choosing investments
+ Gift vs bribe                               Intent, effect, perception
+ Imperative vs private regulation            Government with strong sanctions vs firms and civil society with softer ones
+ Lobbying vs corruption vs state capture     Persuasion vs paying to bend rules vs paying to write them
+ Compliance vs values programmes             Fear of being caught vs shared values
+
+Preparation (from the presentation): don't cram; focus on the class slides; the weekly supplementary materials
+complement (don't add to) the lectures; do the mock exam on Blackboard under real conditions; many lectures
+follow the textbook (Crane et al., Business Ethics, 5th ed., student resources).
+
+
+
+
+                                           CSR & Business Ethics · Exam Study Guide 2026 — page 4 / 37
+                   Session 1: Introduction
+      01           Why CSR matters, how it's measured, and how it relates to the law
+
+
+
+1.1 Why companies have social responsibilities (or not)
+A company is a legal "person": it can sue, be sued and own property, but it can't breathe and isn't natural. So why
+should it care about ethics? Six reasons from the lecture:
+1. Huge power in society (jobs, prices, the environment, politics).
+2. Major contributions to society (products, innovation, jobs, taxes).
+3. Malpractice causes enormous harm (child labour, water pollution).
+4. Employees face pressure to compromise their standards (Wells Fargo staff opened millions of fake accounts to
+   hit sales targets).
+5. Demands on business are more complex.
+6. Businesses face trust deficits.
+ Business reasons (enlightened self-interest)                             Moral reasons
+
+ More, and more satisfied, customers                                      Corporations cause social problems
+ Attract and keep employees                                               They should use their power responsibly
+ Anticipate (pre-empt) legislation                                        All corporate activity has social impact
+ A long-term investment that benefits the firm                            They rely on many stakeholders, not only shareholders
+
+"Or not": Milton Friedman (1970): "The social responsibility of business is to increase its profits", within the rules of
+the game. Managers are entrusted with owners' resources and shouldn't spend them on their own social goals
+(see 2.4).
+  💡 IN PLAIN WORDS
+  Big power = big responsibility. If a company can do a lot of good and a lot of harm, society expects it to think about
+  both.
+
+  🎯 EXAM TIP
+  Friedman and Freeman are not simple opposites. The real disagreement: does stakeholder welfare matter only
+  because it benefits the firm, or also for its own sake?
+
+
+1.2 The Triple Bottom Line
+John Elkington's triple bottom line judges performance on three dimensions:
+
+ People (social)                              Planet (environmental)                                     Profit / Prosperity (economic)
+ Everyone who affects or is affected          Environmental impact and                                   Growth, cost savings, efficiency.
+ by the firm: employees, customers,           accountability.
+ communities.
+
+Sustainability = continuing economic and social activity without undermining the environmental and social
+systems it depends on. Today CSR and sustainability are used almost interchangeably. ESG (environmental, social,
+governance) is how CSR is "measured" in reporting.
+
+
+
+
+                                           CSR & Business Ethics · Exam Study Guide 2026 — page 5 / 37
+  📌 EXAMPLE
+  An electric-car maker cuts tailpipe emissions (planet ✓) but raises questions about battery materials, energy use and
+  workers (people ?). One green product doesn't make the whole company responsible.
+
+  ⚠️ LIMITATION
+  Social, environmental and financial outcomes can't be reduced to one number. TBL widens the evaluation but does not
+  resolve trade-offs.
+
+  🎯 EXAM TIP
+  TBL = People, Planet, Profit/Prosperity (social, environmental, economic).
+
+
+1.3 Carroll's CSR pyramid
+CSR = meeting the economic, legal, ethical and philanthropic expectations of society at a given time (Carroll:
+definition 1979, pyramid 1991).
+
+                                                         Philanthropic
+                                                         DESIRED by society
+
+                                                            Ethical
+                                                       EXPECTED by society
+
+                                                             Legal
+                                                        REQUIRED by society
+
+                                                           Economic
+                                                        REQUIRED by society
+
+ Layer                       Meaning
+
+ Economic                    Stay viable, earn revenue, pay staff and investors. A foundation, not a licence to maximise short-
+                             term profit at any cost
+ Legal                       Obey employment, environmental and consumer-protection law
+ Ethical                     Act fairly beyond the legal minimum (e.g. improve supplier conditions despite weak local law)
+ Philanthropic               Voluntary contributions: donations, education programmes
+
+  📌 EXAMPLE: A SUPERMARKET
+  Stays profitable (economic) · follows food-safety law (legal) · doesn't mislead customers (ethical) · donates food to
+  charity (philanthropic).
+
+  📌 GRAVITY PAYMENTS
+  A very high minimum salary. Economic: must stay sustainable. Legal: wage law. Ethical: pays more because it's fair.
+  Philanthropic: ordinary pay is not charity. Backed by instrumental reasoning (retention) and normative reasoning
+  (fairness).
+
+  ⚠️ CRITICISMS
+  The pyramid doesn't say how to resolve conflicts between layers (the textbook criticism to pick). Philanthropy at the
+  top suggests charity is the highest form of responsibility, but a firm can donate while harming people through its core
+  business. Expectations vary by country and period.
+
+
+
+
+                                          CSR & Business Ethics · Exam Study Guide 2026 — page 6 / 37
+  🎯 EXAM TIP
+  Required = economic + legal; expected = ethical; desired = philanthropic. Donations don't cancel out unethical core
+  operations.
+
+
+1.4 Different approaches to CSR
+                            Explicit CSR (US origin)                                          Implicit CSR (Europe)
+
+ What it is                 A distinct, named, voluntary company activity                     Responsibilities built into laws and institutions
+ Role of the state          Small: company autonomy                                           Large: the state regulates
+ Typical form               Philanthropy, charity programmes, CSR reports                     Labour rights, works councils, social security in
+                                                                                              law
+
+(Matten & Moon 2008.) Same outcome, different explanation: one firm gives benefits because labour law requires it
+(implicit), another as a publicised programme (explicit).
+CSR can also be framed as a moral obligation, a voluntary activity or a strategic opportunity. Definitions to match:
+McWilliams & Siegel (beyond the law) · European Commission (voluntary integration) · Carroll (four responsibilities)
+· Drucker (turning social problems into opportunities).
+ Why engage in CSR? (Nardella &
+                                       Rationale
+ Brammer)
+
+ Social impact seeking / values-       "The right thing to do": rights, duties, moral obligations
+ based
+ Risk management / institutional       "The expected thing to do": avoid boycotts, regulation, social and peer pressure
+ Socio-economic opportunity            "The profitable thing to do": business opportunities that also help society
+ seeking / instrumental
+
+  ⚠️ TRAP
+  Implicit CSR means embedded in institutions, not absent. Choose the motive from the stated rationale ("to avoid
+  boycotts" = risk management).
+
+
+1.5 The spheres of influence of a company
+ Sphere                   What it covers                                                             Example
+
+ Community                Engagement with and impact on local communities                            A factory's noise and traffic; sponsoring
+                          (very important for SMEs)                                                  the local club
+ Workplace                Good working conditions, even where regulation is                          Fair shifts, safety, no harassment
+                          strong
+ Marketplace              Upstream (supply chain) and downstream (consumer                           Checking suppliers for child labour; taking
+                          use, disposal)                                                             back old phones
+ Environmental            Direct and indirect impacts, by-products, resource use                     Cutting emissions and water use
+ Economic                 Shareholders, but also employees (France) and local                        Fair wages and local taxes, not only
+                          communities (India)                                                        dividends
+
+  💡 IN PLAIN WORDS
+  Circles around the company: its neighbours, its staff, its suppliers and customers, nature, and everyone who depends
+  on its money.
+
+
+
+
+                                           CSR & Business Ethics · Exam Study Guide 2026 — page 7 / 37
+1.6 Traditional vs contemporary CSR
+                               Traditional CSR                                                     Contemporary CSR
+
+ Focus                         Risk; reactive                                                      Reward; proactive
+ Link to business              No link to value creation or the business model                     Built into value creation and the business model
+ What CSR does                 Distributes value already created (donations)                       Creates value
+ Slogan                        "CSR is bolted on"                                                  "CSR is built in": performance with a purpose
+
+  📌 EXAMPLE
+  Bolted on: an oil company donates to a park after a pollution scandal. Built in: PepsiCo's "Performance with Purpose"
+  makes healthier products the source of profit.
+
+
+1.7 Ethics vs the law
+Morality = what people believe is right (norms, values, beliefs). Ethics = the systematic study of morality: why
+something is right or wrong. Ethical theory = the frameworks used to judge (see 4.1).
+The law is a partial institutionalisation of social morality: some moral judgments are written into law, but law ≠
+morality. The law can't cover every situation, so ethics fills the gaps (Rasche 2023). "Ethics is knowing the
+difference between what you have a right to do and what is right to do" (Potter Stewart).
+ Zone                                     Example
+
+ Ethical issue but not (yet) legal        Tax loopholes, arms sales to dictators, harmful food additives for children
+ Legal but ethically neutral              Which side of the road you drive on
+ Legal but unethical                      The Nazi Nuremberg race laws (1935)
+ Legal but contested                      Tax avoidance: legal profit-shifting while using public infrastructure
+
+Sometimes what is ethical becomes law (food additives were banned after ethical criticism). Tax avoidance (legal)
+≠ tax evasion (illegal), but legal tax planning can still be unethical.
+
+  📌 APPLE AND IRELAND
+  Strong environmental record, but the EU ruled Ireland's tax deal with Apple was illegal state aid. Avoidance can pass
+  Carroll's legal level and fail the ethical one. Response: a 15% global minimum corporate tax.
+
+  💡 HAIDT'S ELEPHANT AND RIDER
+  We often judge by intuition first (the elephant) and justify it with reasoning afterwards (the rider). Reasoning can still
+  review and change our intuitions.
+
+  🎯 EXAM TIP
+  "It's legal, but…" → legal compliance doesn't settle the moral question (Carroll's legal vs ethical layers). Home vs host
+  country: meeting the local legal minimum can still be ethically criticised.
+
+
+
+
+                                                CSR & Business Ethics · Exam Study Guide 2026 — page 8 / 37
+                    Session 2: Stakeholders
+      02            Who the corporation is for, and how firms prioritise
+
+
+
+2.1 Different stakeholder theories of the firm
+A stakeholder = an individual or group that affects or is affected by a corporation (Freeman 1984). Evan &
+Freeman's principles: corporate rights (don't violate others' rights) and corporate effects (be responsible for the
+effects of your actions).
+ View                      Picture                                                                Key idea
+
+ Traditional               Firm at the centre; owners, suppliers, employees,                      Shareholders first
+ management                customers as inputs and outputs
+ Stakeholder view          Firm surrounded by many groups, each with a two-                       Many legitimate stakes
+                           way relationship
+ Network view              Stakeholders also linked to each other                                 Pressure spreads through the network
+
+  📌 NETWORK EXAMPLE
+  An NGO criticises a retailer's supplier → customers question the retailer, investors worry, regulators investigate. That's
+  the network view.
+
+ Type (Donaldson &
+                              Question                                  Example
+ Preston)
+
+ Normative                    Should firms consider                     Patients have a legitimate claim to affordable medicine
+                              stakeholders?
+ Descriptive                  Do firms consider them?                   A study of how firms actually set prices
+ Instrumental                 Does it pay?                              Affordable medicine improves reputation and market access
+
+  🎯 EXAM TIP
+  Keywords: should = normative, do = descriptive, does it pay = instrumental.
+
+
+2.2 Identifying and analysing changing stakeholder relationships
+Stakeholder management = understanding stakeholders' interests and satisfying them in line with the firm's core
+interests. Serve all, not one: instead of "cut benefits to fund R&D?" ask "how do we keep staff healthy so R&D
+thrives?"
+1. Identification: is the relationship one-sided (often a power gap) or two-way (mutual influence)?
+2. Prioritisation: salience (2.3). Relationships change, so redo the analysis.
+ Stakeholder                  Type               What the firm owes them
+
+ Shareholders                 Primary            Reporting, votes, board seats; responsible financial management
+ Employees                    Primary            Health and safety, pay, voice, privacy, pensions
+ Consumers                    Primary            Safe products, honest pricing, data privacy, take-back
+ Suppliers                    Primary            Fair relations, paying invoices; responsibility for the supply chain
+ Communities, NGOs            Secondary          Limiting pollution and noise, paying taxes, partnerships
+
+
+
+
+                                             CSR & Business Ethics · Exam Study Guide 2026 — page 9 / 37
+Strategic importance ≠ moral entitlement: a weak community may have little power but strong legitimate claims.
+
+2.3 Mitchell's salience theory
+Mitchell, Agle & Wood (1997): managers prioritise stakeholders by power (ability to impose their will), legitimacy
+(appropriateness of the claim) and urgency (need for immediate attention).
+ Attributes                                            Category
+
+ Power only                                            Dormant
+ Legitimacy only                                       Discretionary
+ Urgency only                                          Demanding
+ Power + legitimacy                                    Dominant
+ Legitimacy + urgency                                  Dependent
+ Power + urgency                                       Dangerous
+ All three                                             Definitive (highest salience)
+
+  🧠 MEMORY TRICK
+  Power + legitimacy = DOMinant (they dominate). Legitimacy + urgency = DEPendent (they depend on others for
+  power). Power + urgency = DANGerous (no legitimacy).
+
+  📌 SALIENCE IS DYNAMIC
+  A polluted community (legitimacy + urgency = dependent) becomes definitive when a regulator takes up its cause
+  (power).
+
+  ⚠️ TRAP
+  Salience describes who managers do prioritise, not who they should.
+
+
+2.4 Milton Friedman and the critics of CSR
+ Friedman's argument                                                     Rebuttal
+
+ Only humans have moral responsibility                                   Courts already consider other stakeholders; corporations can
+                                                                         be morally responsible (2.5)
+ Managers are agents of shareholders (principal–agent)                   CSR is also about doing business responsibly, which can raise
+                                                                         profits (PepsiCo)
+ Social problems are the state's job                                     CSR corrects information asymmetries and externalities; if
+                                                                         markets were perfect, there'd be no CSR
+ Adam Smith's invisible hand                                             Business is already in "the business of government"
+                                                                         (lobbying); CSR can increase government accountability (EITI,
+                                                                         "Publish What You Pay")
+
+If owners want social goals, pursuing them fits Friedman. If they want maximum return, social spending needs a
+clear ROI.
+
+  📝 MOCK EXAM 2026
+  Q3: Friedman ≠ "every owner wants maximum immediate profit"; shareholder-approved social goals are consistent
+  with him. Q37: "wait for regulators" → the answer key says Friedman (a simplified reading).
+
+The business case for CSR (reputation, loyalty, risk, staff, market access) has a limit: if CSR is justified only when
+profitable, what about costly but morally necessary conduct? Normative stakeholder theory answers that.
+
+                                         CSR & Business Ethics · Exam Study Guide 2026 — page 10 / 37
+2.5 Corporate citizenship and accountability
+Can corporations be morally responsible? Yes: they have a corporate internal decision structure (French 1979)
+and an organisational culture (Moore 1999). Four considerations: legal identity, agency, organisational culture,
+functional identity.
+Corporate accountability = being answerable for the consequences of your actions. The key is transparency:
+making decisions, policies, activities and impacts visible to stakeholders (hard in complex supply chains).
+Corporate citizenship = the corporate role in governing citizenship rights. Firms step in because governments
+retreat, can't cope, can't act across borders, can't predict problems, and regulate late.
+ Perspective           Meaning                                         Example
+
+ Limited               Philanthropy                                    A bank donates to a hospital
+ Equivalent            CSR: being a good neighbour                     A factory cuts noise and hires locally
+ Extended              Political CSR: protecting social, civil         A tech firm refuses to hand user data to an authoritarian regime
+                       and political rights
+
+Social licence to operate: ongoing acceptance by communities and society, distinct from legal permits (see 9.2).
+
+  ⚠️ TRAP
+  Firms providing public functions aren't elected → democratic legitimacy concern. Values statements are evidence of
+  commitments, not proof of outcomes (Chevron).
+
+
+
+
+                                           CSR & Business Ethics · Exam Study Guide 2026 — page 11 / 37
+                    Session 3: Descriptive Ethical Theories
+     03             How people actually make ethical decisions
+
+
+
+3.1 Descriptive vs normative ethical theories
+                           Normative                                                          Descriptive
+
+ Question                  "What ought we to do?"                                             "Why do people actually behave this way?"
+ Roots                     Philosophy                                                         Psychology
+ Purpose                   Moral justification (prescriptive)                                 Explaining decisions (explanatory)
+ Examples                  Kant, utilitarianism, Rawls, virtue ethics                         Rest's model, Jones's moral intensity
+
+Normative theories mainly feed Rest's judgment stage. A normative theory can tell you the right act without
+explaining why employees fail to do it.
+A decision is ethical in nature when it has significant effects on others, involves a real choice, and someone sees
+its moral meaning.
+
+3.2 Ethical decision-making processes
+Rest's four-stage model (1986):
+
+ 1. Moral awareness                                                          2. Moral judgment
+ Recognising that a situation has an ethical issue.                          Deciding what is right or wrong.
+
+ 3. Moral intention                                                          4. Moral behaviour
+ Prioritising the ethical option and committing to it.                       Actually doing it.
+
+  📌 EXAMPLE
+  A bank employee notices unsuitable sales (awareness), judges them wrong (judgment), decides to protect customers
+  (intention), reports through the right channel (behaviour). Knowing it's wrong but staying silent = behaviour fails.
+
+Moral intensity (Jones 1991): the more intense an issue, the more likely we notice and act on it.
+ Dimension                                  Meaning                                                                     One word
+
+ Magnitude of consequences                  Total harm or benefit                                                       How much
+ Social consensus                           How far society agrees it's right or wrong                                  Agreement
+ Probability of effect                      Likelihood it happens                                                       Likelihood
+ Temporal immediacy                         Delay between act and outcome                                               Delay
+ Proximity                                  Closeness to the people affected                                            Closeness
+ Concentration of effect                    Few people hit hard vs many lightly                                         Focus
+
+What influences decisions? Individual factors: age and gender (mixed evidence), national culture (Hofstede:
+individualism/collectivism, power distance, uncertainty avoidance, masculinity/femininity, long/short-term
+orientation, indulgence), education, personal values, integrity (walking the talk), moral imagination (e.g. job-
+sharing instead of layoffs). Situational factors: issue-related (moral intensity, moral framing) and context-related
+(authority, rewards, bureaucracy, work roles, culture, national context).
+
+
+                                            CSR & Business Ethics · Exam Study Guide 2026 — page 12 / 37
+  💡 MORAL FRAMING AND MUTENESS
+  Framing: language that reveals or hides ethics ("headcount optimisation" instead of "layoffs", "creative accounting"
+  instead of "fraud"). Muteness (Bird & Waters 1989): avoiding moral language even when you see the issue, out of fear
+  of seeming naive, disrupting harmony or challenging authority. Mock Q8 expects "language that obscures ethical
+  issues".
+
+Rationalisation: excuses used after acting ("everyone does it") to protect your self-image. Organisational
+influences: people do what's measured and rewarded (sales-only bonuses → mis-selling), roles, culture, leaders.
+Example: Enron's accounting fraud.
+
+  🎯 EXAM TIP
+  Rest = stages; Jones = issue intensity. Delay = temporal immediacy; closeness = proximity.
+
+
+3.3 Asch conformity study
+Asch (1951): participants matched line lengths in a group where all the others were actors giving the wrong
+answer.
+  63.2% of answers stayed correct; 36.8% conformed to the wrong group answer.
+  About 25% never conformed; the rest conformed at least sometimes.
+  Two reasons to conform: normative influence (to fit in) and informational influence (thinking the group knows
+  better).
+Groupthink: pressure for agreement → bad or unethical decisions (Enron, VW, Challenger). Prevent it with a devil's
+advocate and outside views. Bystander effect (Kitty Genovese): the more witnesses, the less each one acts
+(ambiguity, group cohesion, diffusion of responsibility, culture). The 2007 review showed the original story was
+exaggerated.
+  📌 BUSINESS EXAMPLE
+  Everyone in a meeting nods along to a dodgy forecast, so you stay quiet too (Asch). Ten colleagues see expense fraud
+  and each assumes someone else will report it (bystander effect).
+
+
+3.4 Milgram experiment and related concepts
+Milgram (1961, Yale): "teachers" gave fake electric shocks to a "learner" when told to by a man in a lab coat. 65%
+went to the maximum 450 volts.
+
+ Autonomous state                                                         Agentic state
+ You direct your own actions and take responsibility.                     You follow orders and pass responsibility to the authority.
+                                                                          Triggered when the authority seems legitimate and you
+                                                                          believe it will take responsibility.
+
+Business lessons: obedience explains participation in scandals; build cultures of critical thinking; ethical leaders
+should invite questions. Stanford Prison Experiment (Zimbardo 1971): roles and institutions shape behaviour
+(stopped after 6 of 14 days), but it has serious methodological criticisms.
+
+  ⚠️ TRAP
+  Obedience doesn't remove responsibility. Milgram = obedience to authority; Asch = conformity to a group; Stanford =
+  roles.
+
+
+3.5 Power dynamics and power
+Power = the ability to make others do what you want. Authority = power from a position in the hierarchy: bosses
+set goals, rewards and punishments; employees shift responsibility upward ("I was only following orders").
+
+
+                                         CSR & Business Ethics · Exam Study Guide 2026 — page 13 / 37
+ Base of power (French &
+                              Example
+ Raven)
+
+ Legitimate                   A manager's formal position
+ Reward                       Can give bonuses and promotions
+ Coercive                     Can punish or fire
+ Expert                       Knows more (the lawyer, the IT specialist)
+ Referent                     Admired or liked, so people follow
+
+Power dynamics: high power distance (Hofstede) makes challenging a boss harder. Power without accountability
+enables wrongdoing; the counterweights are governance, ethical leadership and safe reporting channels.
+
+  📌 EXAMPLE
+  A junior analyst sees her admired director inflate numbers. Silence is likely; a confidential hotline shifts the balance.
+
+
+3.6 Moral development (Kohlberg)
+ Level                                Stage                                                   "Right" means…
+
+ Pre-conventional (self)              1. Obedience and punishment / 2. Self-                  Avoiding punishment / what benefits me
+                                      interest
+ Conventional (others)                3. Interpersonal conformity / 4. Law                    Pleasing those close to me / following rules
+                                      and order
+ Post-conventional (principles)       5. Social contract and rights / 6.                      Upholding rights / self-chosen principles of
+                                      Universal principles                                    justice
+
+Most adults reason at the conventional level, so culture, rules and bosses matter a lot. Carol Gilligan criticised
+Kohlberg (male subjects, justice ranked above care) → the ethics of care.
+
+  📌 EXAMPLE
+  Refusing to falsify a report: "I'd get fired" (stage 1), "it's against policy" (stage 4), "investors have a right to honest
+  information" (stage 5).
+
+
+3.7 Whistleblowing
+"The disclosure by organisation members (former or current) of illegal, immoral, or illegitimate practices under the
+control of their employers, to persons or organisations that may be able to effect action" (Near & Miceli 1985).
+  Internal (managers, hotline) or external (regulators, media); overt or anonymous.
+  Can be ignored, can harm the whistleblower (retaliation), and people often take time to come forward.
+  The dilemma: loyalty to the employer vs duty to the public.
+
+  📌 EXAMPLES
+  Edward Snowden (NSA), Frances Haugen (Facebook, 2021), Pav Gill (Wirecard).
+
+Protection: the EU Whistleblower Directive 2019/1937 (see 12.3). Linked to personal integrity and Rest's
+behaviour stage.
+
+
+
+
+                                            CSR & Business Ethics · Exam Study Guide 2026 — page 14 / 37
+                   Session 4: Ethical Theories
+     04            Normative theories and how to apply them
+
+
+
+4.1 Morality, ethics and ethical theory
+ Concept               Central question                                                 Example
+
+ Morality              What do people believe is right?                                 "Exploiting workers is wrong."
+ Ethics                Why is it right or wrong? (the study of morality,                What makes exploitation unacceptable?
+                       using reason)
+ Ethical theory        Which framework guides the judgment? (the                        Could a duty- or consequence-based theory justify
+                       "toolbox")                                                       it?
+
+Morality → ethics → ethical theory → solutions. Business ethics = the study of business situations where right and
+wrong (morally, not commercially) are at stake, to reach an informed decision.
+
+  ⚠️ TRAP
+  An answer using "ethics" and "morality" as synonyms is probably wrong.
+
+
+4.2 Absolutism and relativism
+ View                    Meaning                                                                     Example
+
+ Absolutism              Universal, objective, rational principles                                   "Child labour is wrong everywhere."
+ Relativism              Morality depends on culture and context (gifts, gender,                     "Gifts to officials are normal here."
+                         age, time)
+ Pluralism               Values can conflict yet be legitimate; agree on basic                       Global core rules, local adaptation
+                         principles in context
+
+Descriptive relativism observes that beliefs vary; normative relativism claims rightness depends on culture.
+Disagreement doesn't make every local practice acceptable. Golden Rule: treat others as you'd want to be treated.
+Platinum Rule: treat others as they want to be treated.
+
+4.3 Consequentialist and non-consequentialist theories
+                            Consequentialist (teleological)                                  Non-consequentialist (deontological)
+
+ Judges                     The ends: outcomes                                               The means: principles, intentions
+ Theories                   Ethical egoism, utilitarianism                                   Ethics of duty (Kant), rights and justice
+ Heuristic                  Democratic elections                                             The Golden Rule
+
+  ⚠️ SLIDE ERROR
+  The Module 3 "Key Takeaways" slide swaps the labels. Correct: egoism and utilitarianism are consequentialist.
+
+
+4.4 Ethical egoism
+An action is right if decision-makers pursue their own rational, long-term self-interest (Hobbes, Ayn Rand). Rules:
+equal right for everyone, no interference with others, no duty to sacrifice unless it benefits you too. Egoism ≠
+selfishness (selfishness is impulsive and short-term).
+
+
+                                          CSR & Business Ethics · Exam Study Guide 2026 — page 15 / 37
+Enlightened egoism: helping others because it serves you long-term (sustainability for the brand). Adam Smith's
+invisible hand: self-interest + free competition + good information → collective welfare (but Smith also stressed
+sympathy and justice).
+In business: fits Friedman; explains tax minimisation, outsourcing, lobbying, but not fraud or coercion. Critiques:
+can't settle clashing interests, exploits the weak, ignores justice and the common good, assumes perfect markets.
+
+4.5 Utilitarianism
+Bentham and Mill: right = the greatest good for the greatest number. Features: consequentialism, hedonism
+(maximise happiness), maximalism (net benefit even if some lose), universalism (everyone counts equally).
+ Type                      Idea                                                                                 Thinker
+
+ Act                       Judge each act by its outcome                                                        Bentham
+ Rule                      Follow rules that tend to maximise happiness                                         Mill
+ Ideal                     "Good" includes friendship, beauty, knowledge                                        Moore
+
+Six steps: alternatives → stakeholders → consequences → probability and size → compare net outcomes →
+choose. Critiques: measuring happiness, whose pleasure counts, the majority can justify harming a minority
+(sweatshops), uncertainty, it ignores integrity.
+
+  📌 EXAMPLE
+  Close one factory to save the company, or keep all open and risk collapse? Count jobs lost, community effects and
+  survival. Hiding a product defect isn't automatically utilitarian: injuries, distrust and lawsuits count too.
+
+
+4.6 The categorical imperative (Kant)
+What matters is the intention: act from duty, not usefulness. The good will is the only thing unconditionally good.
+ Test                        Question                                                          Example that fails
+
+ Consistency                 Can I will my rule without contradiction?                         Deceptive reporting destroys reporting itself
+ Universality                Could every firm do it?                                           Child labour everywhere
+ Human dignity               Do I treat people as ends, never merely as                        Workers treated as numbers
+                             means?
+
+Business: honour contracts, tell the truth, refuse bribes, disclose defects, refuse a legal tax loophole that would
+collapse the system if everyone used it. Problems: undervalues outcomes, over-weights motives, assumes
+rationality, individualistic, duties can clash (truth vs loyalty).
+  📌 THE DARK KNIGHT FERRY DILEMMA
+  Blow up the other ferry to save yourself? Egoism: save your group. Utilitarian: count lives. Kant: don't kill innocent
+  people.
+
+
+4.7 The theory of rights and justice
+Respect for universal human rights (dignity, freedom, equality): basic, inalienable, unconditional, non-negotiable.
+Every right implies a duty (my right to fair pay = your duty to pay it). Thinkers: Locke (life, liberty, property),
+Rousseau (social contract), Rawls (justice as fairness). The basis of constitutions, the UN Declaration (1948), the
+ECHR (1953) and the UN Global Compact (~23,000 firms).
+Isn't it Kant? Both centre on duty and respect, but Kant grounds duties in reason, while rights ethics grounds them
+in pre-existing rights.
+
+
+
+                                          CSR & Business Ethics · Exam Study Guide 2026 — page 16 / 37
+ Justice                 Meaning                                                     Business example
+
+ Distributive            Fair distribution of wealth, opportunity,                   Fair pay, gender equity
+                         burdens
+ Procedural              Fair processes                                              Transparent hiring
+ Retributive             Fair punishment                                             The same sanctions for everyone
+ Compensatory            Fair compensation for harm                                  Paying for environmental damage
+
+
+4.8 The social contract (Rousseau)
+
+  💡 IN PLAIN WORDS
+  Free and equal people agree to give up some freedom to follow common rules (the "general will"), and in return they
+  get rights and protection. Legitimate authority comes from this agreement (Rousseau, 1762).
+
+In business: society lets firms operate, and in return firms must serve society. Break the deal and you lose your
+social licence to operate. Kohlberg's stage 5 ("social contract and rights") is reasoning at this level.
+
+4.9 Rawls's approach to fairness
+Choose society's rules behind a veil of ignorance, without knowing your wealth, class, gender or abilities. If you
+might be enslaved, you won't allow slavery. Everyday version: "you cut the cake, I choose the piece".
+1. Liberty principle: equal basic liberties for all.
+2. Inequalities are just only if they benefit the least advantaged (difference principle) and come with positions
+   open to all under fair equality of opportunity.
+  📌 EXAMPLE
+  Designing a pay system without knowing if you'll be the CEO or the cleaner.
+
+  ⚠️ TRAP
+  Rawls does not require identical incomes.
+
+
+4.10 Alternative ethical theories
+
+ Virtue ethics (Aristotle)                                                  Ethics of care (feminist)
+ "Good actions come from good persons." What kind of                        Empathy, relationships and compassion over abstract
+ person should I be? Virtues are habits (honesty, courage);                 rules. Moral problems are conflicts of responsibilities in
+ the golden mean lies between extremes (courage                             relationships (Gilligan). Weakness: partiality to those
+ between rashness and cowardice); phronesis = practical                     close to you.
+ wisdom; eudaimonia = flourishing. Weakness: no clear
+ decision rule.
+
+  📌 FILMS FROM CLASS
+  The Devil Wears Prada: small compromises become habits that wear down integrity (virtue). The Intern: Ben listens to
+  his burnt-out CEO as a person, not a title (care).
+
+Nietzsche: questions the origins of moral values and their link to power; not a decision formula.
+
+4.11 Applying ethical theories and the prism argument
+Prism argument: no single theory has the right answer; each is a prism lighting up a different side. Use several,
+see where they agree and disagree, and build consensus.
+
+
+                                           CSR & Business Ethics · Exam Study Guide 2026 — page 17 / 37
+Informal guide: intentions (deontology) · outcomes (utilitarian) · environment and your "elephant" (relativism) ·
+what a virtuous person would do · relationships (care) · company values (descriptive).
+
+  📌 SUPPLIER CHOICE
+  A: ethical but expensive. B: cheap, legal, but labour problems. Egoism → B. Utilitarianism → B (contestable). Kant → A.
+  Rights → A.
+
+  📌 TROLLEY PROBLEM
+  Divert to kill one and save five? Utilitarian yes; Kant no (using someone as a means). Awad et al. (2020): 70,000 people
+  in 42 countries answered differently by country.
+
+  🎯 EXAM TIP
+  Spot the lens from the keyword: duty → Kant; greatest total benefit → utilitarian; least advantaged → Rawls; character
+  → virtue; relationships → care.
+
+
+
+
+                                         CSR & Business Ethics · Exam Study Guide 2026 — page 18 / 37
+                    Session 5: Shareholders
+      05            Ownership, governance and markets
+
+
+
+5.1 Shareholders as stakeholders
+Shareholders provide equity capital and hold financial and governance rights. Davos Manifesto 2020: a
+company's purpose is to engage all stakeholders in shared, sustained value creation.
+Ownership is different in a corporation: the board controls the "owned" property (locus of control); thousands of
+shareholders dilute the sense of ownership (fragmentation); shareholders want profit while directors may want
+growth.
+ Rights                      Examples
+
+ Economic                    Dividends, the residual claim after liquidation, the sale price of shares
+ Decision-making             Electing the board; votes on ordinary issues (auditor, CEO pay) and extraordinary ones (mergers)
+ Other                       Information, suing officers ("derivative" lawsuits), selling shares
+
+One share, one vote. Dual-class shares: Zuckerberg owns under 13% of Meta but controls over 60% of the votes.
+ Investor                         Characteristic                                                    Implication
+
+ Long-term individual             Holds for years                                                   Long-term value
+ Institutional (BlackRock,        Largest owner in ~88% of S&P 500 firms                            Huge influence
+ Vanguard, State Street)
+ ETF investor                     Diversified fund                                                  Delegates voting
+ Day trader                       Very short holding                                                Immediate price
+ Activist                         Buys shares to influence                                          Voting, engagement, campaigns
+ Short seller                     Borrows and sells; gains if the price falls                       Opposite interests
+ Sovereign fund (Norway,          Long-term                                                         Votes on values
+ ~1.5% of listed firms)
+
+Activism vs SRI: activism influences behaviour (voting, engagement: Engine No. 1 vs ExxonMobil); SRI selects
+investments (negative screening excludes, e.g. child labour; positive screening favours, e.g. green tech). ESG =
+how environmental, social and governance factors affect value. Double materiality (EU) = financial risks to the firm
+(outside-in) + the firm's impacts on people and planet (inside-out).
+
+  🎯 EXAM TIP
+  Shareholders are not all the same. Excluding = negative screening. Double materiality ≠ two financial metrics.
+
+
+5.2 Corporate governance
+"The system by which companies are directed and controlled" (Cadbury 1992): goal setting, supervision, control
+and sanctioning. Narrow: shareholders and management. Broad: all stakeholders.
+                             Anglo-Saxon                                                      European (German)
+
+ Board                       Single-tier                                                      Two-tier: management + supervisory board
+ Workers                     Usually no seats                                                 Co-determination: 50% of supervisory seats in
+                                                                                              firms with 2,000+ staff
+
+
+
+                                           CSR & Business Ethics · Exam Study Guide 2026 — page 19 / 37
+Ethical issues: (1) accountability and control: independent boards need outsiders, competence, limited terms and
+information; (2) executive pay: e.g. Starbucks CEO $95.8m vs a ~$15,000 median worker; "Fat Cat Thursday"; pay
+should reward long-term value; (3) board diversity: EU directive, 40% of non-executive seats (or 33% of all seats)
+for women by June 2026; (4) shareholder democracy: formal votes ≠ equal influence (BlackRock's ESG support
+fell from 47% in 2021 to 4% in 2024).
+
+5.3 Principal–agent theory
+Shareholders (principals) delegate to managers (agents) (Eisenhardt 1989). Two problems:
+
+ Conflict of interest                                                      Information asymmetry
+ Managers may want pay, prestige and job security more                     Managers know far more than outside shareholders.
+ than shareholder value.
+
+Result: agency costs (monitoring, incentives, losses).
+
+  📌 EXAMPLE
+  A CEO pushes an acquisition that boosts his prestige but has weak value. The board should check forecasts, get an
+  independent valuation and consider alternatives.
+
+
+5.4 Ethical issues related to financial markets
+ Issue                       What it is                                                                  Example
+
+ Insider trading             Trading on non-public information                                           Buying shares before an
+                                                                                                         unannounced takeover
+ Market manipulation         False rumours or trades to move prices                                      "Pump and dump"
+ Short-termism               Quarterly targets over long-term value                                      Cutting maintenance to beat a
+                                                                                                         forecast
+ Speculation                 Betting on prices, e.g. food                                                Higher food prices for the poor
+ Excessive risk (moral       Private gains, public losses                                                2008 bank bail-outs
+ hazard)
+ Conflicts of interest       Auditors or raters paid by the firms they judge                             Enron and Arthur Andersen;
+                                                                                                         Wirecard
+
+Greenwashing in finance: DWS (Deutsche Bank) was fined for overstating its ESG credentials. ESG ratings suffer
+from poor data and differing methods: a high rating ≠ real improvement.
+
+  🔗 THEORY LINK
+  Kant: insider trading isn't universalisable (markets would collapse). Utilitarian: manipulation harms many.
+
+
+
+
+                                          CSR & Business Ethics · Exam Study Guide 2026 — page 20 / 37
+                    Session 6: Employees
+     06             Rights, fairness and work around the world
+
+
+
+6.1 Employee rights and representation
+ Employee right                                 Main ethical issues
+
+ Freedom from discrimination                    Recruitment, harassment, equal opportunity
+ Privacy                                        Monitoring, data, testing
+ Due process                                    Discipline, promotion, dismissal
+ Participation and association                  Unions and representation
+ Healthy and safe conditions                    Safety, work–life balance
+ Fair wages                                     Pay, industrial disputes
+ Freedom of conscience and speech               Whistleblowing
+ Right to work                                  Fair access (not a right to be hired by a particular firm)
+
+Representation: direct (team meetings, surveys), indirect (unions, works councils), co-determination (joint
+decisions), France's CSE (firms with 11+ workers). Financial participation (shares, profit-sharing) vs operational
+(delegation, consultation). Unions offset weak bargaining power. Duties: follow the contract, perform, act lawfully,
+respect property.
+Privacy: proportionality, consent, purpose limitation (Humanyze tracking at ESCP: purpose? consent?
+proportionality?). Work–life balance: right to disconnect (France), presenteeism, flexible work can become
+precarious work.
+
+6.2 Employees as stakeholders
+Employees provide labour, knowledge and effort; work shapes identity, dignity and security. The relationship is
+unequal. Instrumental view: good relations improve productivity. Normative view: workers deserve dignity
+regardless of profit.
+"Human resources"? Kant forbids treating people merely as means. Misemployment = a poorly matched role, bad
+for both sides; meaningful work = engaging, varied, freely chosen (Amazon warehouses picking 300–400 items
+an hour "remove all thinking"). Theory X (workers avoid work, need control) vs Theory Y (work can be meaningful,
+people seek responsibility): managers' assumptions, not personality types. Moral hazard: rogue traders Nick
+Leeson and Jérôme Kerviel.
+
+6.3 Fair pay
+Fairness = equity, reciprocity, impartiality. Minimum wage = the legal floor; living wage = enough for basic needs;
+fair wage = a broader, context-dependent judgment (mock Q11: "context dependent"). Wage inequality = the gap
+between highest and lowest paid; wage gap = different pay for the same work.
+ German gender pay gap causes                                                               Share
+
+ Sectoral segregation                                                                       ≈ 30%
+ Pay discrimination for equal work                                                          ≈ 29%
+ Glass ceiling                                                                              ≈ 21%
+ Unpaid care work                                                                           ≈ 9%
+
+
+                                          CSR & Business Ethics · Exam Study Guide 2026 — page 21 / 37
+Claudia Goldin won the 2023 Nobel Prize for this research. Solutions: pay transparency, parental leave, quotas
+(contested), childcare.
+
+6.4 Maslow's hierarchy of needs
+ Level                           At work
+
+ 1. Physiological                Living wage, breaks, food
+ 2. Safety                       Safe workplace, job security, a contract
+ 3. Belonging                    Teams, inclusion, no discrimination
+ 4. Esteem                       Recognition, fair pay, a voice
+ 5. Self-actualisation           Meaningful work, development
+
+  💡 IN PLAIN WORDS
+  Lower needs first: purpose can't motivate someone who can't pay rent. Sweatshops fail levels 1–2; meaningful work
+  sits at 4–5.
+
+
+6.5 Workplace discrimination
+Decisions based on an enduring characteristic other than merit that is irrelevant to the job. Direct = explicit
+unfavourable treatment; indirect = a neutral rule that disadvantages a group. Grounds: age, gender (glass ceiling,
+glass cliff), race (bamboo and canvas ceilings), disability, intersectionality. Diversity (differences) ≠ inclusion
+(meaningful participation).
+
+  📌 BROWN EYE / GREEN EYE
+  Labels from authority started discrimination; the "better" group performed better; when roles were swapped people
+  took revenge.
+
+Equal opportunity (procedural: anonymous CVs, clear criteria) vs affirmative action (outcomes: quotas, targeting).
+Reverse discrimination is contested. Deloitte DEI case: diversity tools led to a $21.5m settlement under US political
+pressure.
+
+6.6 Different forms of justice
+ Justice                 Meaning                                                     At work
+
+ Distributive            Fair distribution of rewards                                Fair pay, gender equity
+ Procedural              Fair processes                                              Transparent hiring, unbiased evaluation
+ Retributive             Fair punishment, or making up for past                      Consistent sanctions; affirmative action as correction
+                         wrongs
+ Compensatory            Compensation for harm                                       Paying victims
+
+Rawls: would the labour market be fair behind a veil of ignorance? The gig economy fails justice tests: risk shifts
+onto the least secure workers.
+
+6.7 Migrant workers
+Migrants ≠ expats: fewer freedoms and protections, restricted rights to work (refugees, migrants, students),
+dependence on recruiters. Example: European fruit pickers with poor housing, "service fees" and below-minimum
+wages. Race to the bottom: firms move to weak-regulation countries; cultural variation doesn't make exploitation
+acceptable.
+
+
+                                           CSR & Business Ethics · Exam Study Guide 2026 — page 22 / 37
+  🔗 CHOICE VS RIGHTS
+  Choice argument (Friedman, Krugman): sweatshop work beats unemployment. Rights counterargument: structural
+  injustice means no real choice (Kant). Raising wages $0.50/hour costs firms little but helps workers a lot.
+
+
+6.8 Characteristics of modern slavery
+A person is enslaved if they are (Anti-Slavery International):
+1. forced to work through mental or physical threat;
+2. owned or controlled by an "employer" through abuse;
+3. dehumanised, treated as a commodity;
+4. physically constrained or restricted in movement.
+Forms: forced labour (passports taken), debt bondage, trafficking, child labour, domestic servitude. The ILO (2021)
+estimated ~50m people in modern slavery. Laws: UK Modern Slavery Act 2015, French Loi de Vigilance, EU
+CSDDD.
+
+  🎯 EXAM TIP
+  Recruitment debt + retained passport + threats = not free work, even with a contract.
+
+
+
+
+                                        CSR & Business Ethics · Exam Study Guide 2026 — page 23 / 37
+                  Session 7: Consumption, Social Innovation
+     07           Consumers' rights, marketing ethics and inclusion
+
+
+
+7.1 Consumers as stakeholders
+Firms' actions affect consumers: the heart of the stakeholder definition. Business case: no customers, no sales.
+Normative: consumers have legitimate interests regardless of profit. Kant: treat consumers as ends, not only as
+means. Customer (buys) ≠ consumer (uses): a parent buys, the child eats.
+Brand hate (intense negative emotion, often caused by poor CSR): negative word-of-mouth (criticises but keeps
+buying) · boycott (stops buying) · sabotage (tries to harm). Consumers also have duties: no lying, no "wardrobing"
+(returning worn clothes), no fake reviews.
+
+7.2 Caveat emptor
+"Let the buyer beware": the consumer's only right was to refuse to buy; protecting themselves was their own job.
+It assumes competitive markets, free information, rational consumers. Problem: firms know far more than
+consumers.
+Replaced by the UN Guidelines on Consumer Protection (1985, 1999): the right to safety, to be informed, to
+choose, to be heard, and to sustainable consumption. The shift is from individual responsibility to corporate
+accountability.
+
+  📌 EXAMPLE
+  A used car sold "as seen" = caveat emptor. A new car with a warranty and a recall system = consumer rights.
+
+
+7.3 Product safety
+Producers must provide products that are safe and fit for purpose; consumers must use them as intended.
+Unlimited safety is impossible: it's a balance of due care, labelling and awareness.
+  📌 TIDE PODS (P&G)
+  Colourful, soft, candy-like pods in a clear tub: 8 child deaths and poisonings of people with dementia. Response:
+  opaque packaging, child locks, a bitter taste, warnings. The 2018 "Tide Pod Challenge": when do consumers' duties
+  override producers'?
+
+
+7.4 Ethical behaviours in marketing
+ Area                    Issues                                                                         Example
+
+ Product policy          Safety, quality, honest labelling, fair testing, environmental                 Planned obsolescence
+                         impact, vulnerable users
+ Communication           Deception, misleading claims, intrusiveness, materialism,                      "You're not good enough without it"
+                         artificial wants, stereotypes, AI manipulation
+ Pricing                 Excessive pricing, price fixing, predatory pricing, deceptive                  Low-fare airline add-ons
+                         pricing (hidden fees)
+
+Other areas: distribution (manipulative sales), market research (privacy), strategy (targeting the vulnerable).
+
+
+
+
+                                         CSR & Business Ethics · Exam Study Guide 2026 — page 24 / 37
+7.5 Consumer exclusion
+Certain groups are denied fair access to markets: economic (prices, credit) · digital (no internet) · geographical
+("red-lined" areas, rural banking deserts) · cultural/design (language, body type, disability). Biased algorithms
+(credit scoring) make it worse. Market participation is a form of citizenship.
+
+7.6 Inclusive marketing
+The answer to exclusion: design products, prices, channels and messages to serve and respectfully represent
+diverse consumers. Examples: accessible stores and websites, many sizes and skin tones, ads without
+stereotypes, affordable "bottom of the pyramid" products (Unilever Shakti). Beware rainbow-washing (inclusion
+claims without change).
+
+7.7 Deception in marketing
+Persuasion is fine; deception is when people's ability to choose rationally is undermined by false beliefs (Boatright
+2012). UK ASA: ads must be "legal, decent, honest and truthful". Judge by: interference with rational choice,
+separating fact from fiction, potential harm.
+Greenwashing: misleading environmental claims ("completely sustainable" because of recyclable packaging). New
+EU rules: claims must be verifiable (risk: greenhushing). Regulation: Europe mostly self-regulation (EASA), the US
+mostly courts.
+  📝 MOCK Q32
+  The "natural ingredients" snack = "greenwashing" in the answer key (conceptually: misleading marketing).
+
+
+7.8 Microcredit
+Tiny loans to poor people without collateral. Muhammad Yunus, Grameen Bank (Bangladesh), Nobel Peace Prize
+2006. Group lending: peer pressure replaces collateral; mostly women borrowers.
+
+ For                                                                       Against
+ Fights exclusion, empowers women, treats the poor as                      High interest, over-indebtedness (Andhra Pradesh 2010),
+ capable customers.                                                        mixed evidence on poverty, mission drift.
+
+
+7.9 Consumer sovereignty
+"The customer is king", but only if three elements hold (Smith 1995):
+ Element                  Meaning                                                       Test
+
+ Capability               Free from limits on rational decisions                        Age, education, health
+ Information              Enough good-quality information                               Quantity, comparability, bias
+ Choice                   Real chance to switch                                         Competitors, switching costs
+
+  📌 META / SOCIAL MEDIA
+  Can 9–16-year-olds decide rationally? Do users understand the algorithms? Are there real alternatives? We feel in
+  control, but often aren't. Hidden cancel buttons = formal but not meaningful choice.
+
+Attitude–behaviour gap: 70% say a cause could influence their purchases, but hypothetical bias (~21%) and social
+desirability bias inflate this.
+
+
+
+
+                                          CSR & Business Ethics · Exam Study Guide 2026 — page 25 / 37
+7.10 Consumer vulnerability
+Being unable to make informed, reasoned purchase decisions: lack of education, old age, illness, grief or debt,
+youth. Where there's vulnerability, there's a duty of care. Risks: in-app purchases, payday loans, gambling apps,
+fear appeals. Children: strict ad rules, "pester power".
+  🔗 THEORY LINK
+  Consequences alone may show little harm; rights and duties ask whether exploiting children's vulnerability is ever
+  acceptable.
+
+
+
+
+                                        CSR & Business Ethics · Exam Study Guide 2026 — page 26 / 37
+                    Session 8: Suppliers and the Supply Chain
+        08          Responsibility beyond the factory gate
+
+
+
+8.1 Suppliers and competitors as stakeholders
+Suppliers and competitors are co-producers of responsible value: interdependence, fair competition, a
+responsibility chain, shared reputation risk. Supplier tiers: Tier 1 = direct, Tier 2 = supplies Tier 1, Tier 3 = raw
+materials. Global production networks: macro (governments) · meso (firms, suppliers, CSOs) · micro (workers,
+consumers).
+Competitors ("forgotten stakeholders"): legal rights and moral claims to fair play, but not protection from normal
+competition. Problems: overly aggressive competition (espionage, dirty tricks: Uber ordered and cancelled 5,000+
+Lyft rides) and insufficient competition (price fixing). Value Net: customers, suppliers, competitors, complementors
+→ co-opetition (cooperating on charging standards while competing).
+
+8.2 Gifts, bribes and international business
+Three tests: the giver's intent, the effect on the receiver, the perception of others.
+ Term                           Meaning
+
+ Gift                           Small, open, customary, no expectation
+ Bribe                          Something given to improperly influence a decision
+ Facilitation payment           A small payment to speed up routine action (allowed by the US FCPA, banned by the UK Bribery
+                                Act)
+ Extortion                      A payment demanded under threat
+
+Laws: US FCPA (1977), OECD Convention (1997), UK Bribery Act (2010). Guanxi: tolerated out of respect for local
+tradition, not relativism. How common bribery is somewhere doesn't make it acceptable.
+
+  📌 EXAMPLE
+  A supplier offers your buyer a free holiday during contract renewal: it fails all three tests. Declare and decline.
+
+
+8.3 Power and dependence in buyer–supplier relationships
+Relationships rest on mutual dependence but have a power imbalance: unfair terms, pushing cost and risk onto
+small suppliers, last-minute renegotiation. Misused power → lower quality, less innovation, job losses; well-used
+power → a "race to the top". Buyers can push certification costs onto dependent suppliers (Delmas & Montiel
+2009).
+
+  📌 KELLOGG'S VS EDEKA
+  Kellogg's raised prices by up to 45% and stopped deliveries; shelves emptied; settled later. Fair cost or abuse of
+  power?
+
+
+8.4 Supply chain responsibility
+Extended chain of responsibility: brands answer for suppliers they don't own; no contract ≠ no responsibility (Tier
+3 exploitation still matters). Traceability (knowing where inputs come from) + due diligence (identify, prevent,
+monitor, remedy harm) are complementary (mock Q12).
+CSDDD (EU): large firms (5,000 staff / €1.5bn) must address human-rights and environmental impacts in their
+chains; fines up to 3% of worldwide turnover; victims can claim compensation. Builds on the French Loi de
+
+
+                                          CSR & Business Ethics · Exam Study Guide 2026 — page 27 / 37
+Vigilance and the German LkSG. Downstream responsibility too: exporting e-waste to avoid costs = downstream
+irresponsibility (mock Q22).
+
+8.5 Ethical sourcing
+Adding social, ethical and environmental criteria to purchasing (codes, audits, certification). Approaches:
+compliance (codes, zero tolerance) · collaboration (targets, working with suppliers) · development (both +
+empowering workers). It only works if implemented and monitored. ISO 14001 certifies a process, not perfect
+outcomes. Fair trade = better terms for disadvantaged producers (part of ethical sourcing, not a synonym).
+
+  🔗 WAGE INEQUALITY THROUGH FOUR LENSES
+  Rawls: at least a living wage. Friedman: fine if voluntary, fix the rules if there's no bargaining power. Kant: no poverty
+  wages. Utilitarian: an extra euro matters more to the worker.
+
+
+8.6 Responsible consumption
+Buying and using products in ways that respect people and planet: buy less and better, repair, share, second-hand,
+return for recycling. Strategies: green products, product recovery, services instead of products, demand reduction.
+Consumer acceptance matters (people hesitate over refurbished goods).
+
+8.7 Circular economy
+Linear: take → make → use → dispose (with planned obsolescence). Circular: keep resources in use: reuse,
+repair, refurbish, remanufacture, recycle. Keeping a product in use often preserves more value than recycling it.
+Recycled (recovered materials) ≠ refurbished (a used product restored).
+
+  ⚠️ TRAP
+  Circular ≠ zero impact (reverse logistics, energy). Shipping waste abroad is not circularity.
+
+
+
+
+                                          CSR & Business Ethics · Exam Study Guide 2026 — page 28 / 37
+                   Session 9: Civil Society Organisations and
+     09            Social Entrepreneurship
+                   The third sector and hybrid organisations
+
+
+
+9.1 Civil society as a stakeholder
+
+Who they are
+CSOs are neither business nor government but promote causes: NGOs, charities, unions, religious groups,
+associations, pressure groups. The "third sector", interacting with state and market. US ≈1.5m non-profits, India
+≈2m, Germany ≈800,000. Formal (registered, legal status, steady funding) vs informal (fluid, digital, ad hoc).
+Growing because of government and market failure, low trust, and problems that cross borders.
+Their stake is indirect and representative: they speak for people or for nature and animals, and represent a narrow
+interest group. They often self-declare as stakeholders (Wheeler et al. 2002), which doesn't guarantee
+recognition, but ignoring them can backfire.
+How they operate
+
+ Function                 What it does
+
+ Watchdog                 Monitors and exposes wrongdoing, reduces information asymmetry
+ Mobilisation             Turns public concern into campaigns and protests
+ Advocacy                 Voices claims, influences policy and opinion
+ Norm-setting             Shapes what society expects of firms
+
+Classification (den Hond & de Bakker 2007): contention ("foe") vs collaboration ("friend") · radical vs reform ·
+sectional (members' interests, e.g. a union) vs promotional (a cause, e.g. Greenpeace). Targets (Hendry 2006):
+repeat offenders, visible industry leaders (McDonald's, Primark), consumer-facing and high-scrutiny sectors.
+
+What gives them power
+
+ Source                        Explanation
+
+ Legitimacy and trust          Seen as acting for the public good (so independence matters)
+ Reputation leverage           Media, naming and shaming, boycotts
+ Mobilisation                  Supporters and digital networks create urgency
+ Expertise                     Research and on-the-ground knowledge
+ Alliances                     Governments, investors, media, other NGOs
+ Access to institutions        Lobbying, litigation, standard-setting (fair trade, FSC)
+
+CSO accountability: donors vs beneficiaries. Independence: close partnerships (WWF and Coca-Cola) can
+damage it. Business–CSO partnerships: firms get expertise and legitimacy; CSOs get resources and reach; risks
+are power imbalance and lost independence.
+
+9.2 Social licence to operate
+The ongoing acceptance of a company's activities by society, especially local communities and civil society (Prno
+& Slocombe 2012), distinct from legal permits. Built through engagement, transparency, demonstrated
+responsibility and consistency.
+
+
+                                          CSR & Business Ethics · Exam Study Guide 2026 — page 29 / 37
+  📌 EXAMPLE
+  A mine has every permit, but an NGO reveals harm to residents → protests, delays, reputational damage. Authorised,
+  but not accepted.
+
+  🎯 EXAM TIP
+  Legal permits ≠ social licence.
+
+
+9.3 Different types of activism
+ Tactic                        Meaning                                                                   Example
+
+ Indirect action               Communication, advocacy, research, lobbying                               Email and social-media campaigns
+ Non-violent direct action     Physical intervention without violence                                    Demonstrations, boycotts,
+                                                                                                         occupations, blockades
+ Violent direct action         Intimidation, coercion, force                                             Sabotage, dismantling
+
+Tactics are chosen by damage or gain, effort and time, and can escalate. Boycotts don't always cut profits (BP
+boycotts hurt local franchisees). A good cause doesn't justify every tactic.
+
+  📌 MSF ACCESS CAMPAIGN
+  HIV drugs cost $10,000–15,000 a year; MSF built a coalition, framed it as a moral emergency, used litigation and the
+  media; prices fell by 99%+ (2001), but patents stayed: a partial victory.
+
+
+9.4 Social entrepreneurship
+
+How they function
+A social enterprise uses commercial revenue to serve a social mission rather than shareholder profit. Social
+economy (cooperatives, charities), social innovation (new solutions: Ambikapur's plastic-for-meals, Akshar
+School's plastic fees), social business (hybrids: Grameen Bank, TOMS).
+Hybrid types: socially responsible business · social business (balances profit and purpose) · non-profit social
+business (grants + a commercial arm). Differentiated model: business activity funds the mission. Integrated
+model: beneficiaries pay for the service. Not an NGO: it aims to be self-sustaining.
+
+  📌 GRAMEEN DANONE (SHOKTIDOI YOGHURT)
+  A 50:50 joint venture, no dividends; fortified yoghurt for malnourished Bangladeshi children; 80g for 5 taka, sold door
+  to door by "Grameen ladies". In 2008 milk prices doubled → a smaller rural cup (60g for 6 taka) and pricier city sales
+  to cross-subsidise. Problems: reaching the poorest, the cold chain, plastic cups.
+
+Balancing tensions
+
+ Paradox                            Meaning
+
+ Mission vs market                  Earning money without drifting from the purpose
+ Global vs local                    Scaling up while staying locally relevant
+ Innovation vs stability            Experimenting without risking vulnerable clients
+ Legitimacy vs authenticity         Too business-like loses communities; too mission-driven loses investors
+
+Mission drift = moving away from the social purpose (e.g. from low-income to wealthy customers for higher
+margins), not just falling revenue.
+
+
+
+
+                                          CSR & Business Ethics · Exam Study Guide 2026 — page 30 / 37
+                     Session 10: Government as a Stakeholder
+      10             Regulation, influence and accountability
+
+
+
+10.1 Imperative vs private regulation
+                               Imperative regulation                                           Private regulation
+
+ Issued by                     Government                                                      Firms, industry associations, civil society
+ Sanctions                     Strong: police, courts, parliaments                             Softer, indirect (can still bind)
+ Example                       Emissions law with fines                                        Industry code; FSC certification
+
+Related: legal (state-enforced), private (non-state standards) and social regulation (reputation, activism:
+campaigns, boycotts). They reinforce each other. Government's double role: representative of citizens (restricting
+and enabling business, setting the licence to operate) and a stakeholder with its own interests (dependent on
+business for taxes and jobs, sometimes competing with it).
+
+10.2 Lobbying
+A direct, usually private attempt to influence government decisions through information and persuasion, directly,
+via advisers or via industry associations. NGOs lobby too. A "weak form of influence" (McGrath 2005), legal and
+part of democracy.
+It becomes a problem when access is unequal, industry dominates debates, information is selective or misleading,
+or influence is hidden. Judge transparency, evidence quality, conflicts of interest and consequences.
+
+  📝 MOCK Q29
+  An energy firm hires experts and ex-officials to argue against stricter emission rules = lobbying (not bribery,
+  greenwashing or social regulation).
+
+
+10.3 Modes of government intervention
+Governments correct market failures: information asymmetry, negative externalities, overuse of public goods
+(Hahn 2022).
+ Instrument                                    Example
+
+ Setting standards                             Employment rules, data protection
+ Restricting substances                        EU microplastic glitter ban; plastic straws
+ Encouraging ethical behaviour                 Electric-car subsidies
+ (subsidies)
+ Transparency                                  Product labels
+ Market-based: fees and taxes                  UK sugar levy on soft drinks
+ Market-based: tradable permits                Carbon trading, fishing quotas
+
+Voluntary CSR (innovative but weakly enforced) and mandatory regulation (enforceable but costly and hard
+across borders) complement each other. Co-regulation is proactive, cheaper and faster. Regulatory dilemma:
+governments need industry expertise, but closeness risks regulatory capture.
+
+
+
+
+                                            CSR & Business Ethics · Exam Study Guide 2026 — page 31 / 37
+10.4 Corruption
+"The abuse of entrusted power for private gain" (Transparency International): firms pay officials to shape how
+rules are made, applied or enforced. Sustained by elite networks, distance from citizens and pacts of silence;
+measured by the Corruption Perceptions Index. State capture = firms pay to shape the formulation of the rules
+themselves: the biggest threat to the public interest.
+
+  📌 EXAMPLE
+  Presenting research to a ministry = lobbying. Paying an inspector to ignore a violation = corruption. Funding ministers
+  to write the law = state capture.
+
+
+10.5 Transparency and accountability
+If firms act like citizens, they must be accountable (answerable for consequences) and transparent (decisions and
+impacts visible). Quality of transparency (Schnackenberg & Tomlinson 2014): disclosure (timely, accessible) ·
+clarity (understandable) · accuracy (correct, reliable).
+ Right                  Meaning                                                             Corporate role
+
+ Social                 Education, health, welfare                                          Providing or ignoring
+ Civil                  Property, free speech, free markets                                 Enabling or disabling
+ Political              Voting, holding office                                              Channelling or blocking
+
+  🧠 MEMORY TRICK
+  Social → Provide · Civil → Enable · Political → Channel.
+
+
+
+
+                                           CSR & Business Ethics · Exam Study Guide 2026 — page 32 / 37
+                 Session 11: Simulation
+      X          Not included in the exam
+
+
+The DreamWeaver board-meeting simulation (Week 11) is not included in the exam, according to the official study
+guide. Its frameworks (agency theory, stakeholder theory, ethical lenses) are examined through the other sessions.
+
+
+
+
+                                       CSR & Business Ethics · Exam Study Guide 2026 — page 33 / 37
+                    Session 12: Ethics Management
+      12            Making ethics happen inside organisations
+
+
+
+12.1 Implementing ethics programmes
+Ethics management = formally or informally managing ethical issues through policies, practices and programmes
+(Crane et al. 2019): mission and values statements, codes of ethics, training, advice and reporting channels, ethics
+committees, stakeholder management, ethics auditing and reporting, risk analysis. Mostly large firms, not SMEs.
+ Orientation                  Focus
+
+ Compliance                   Prevent, detect and punish violations of law (driven by fear of being caught)
+ Values                       Shared values, self-governance, ethics where no rules exist
+ External                     Satisfying key external stakeholders
+ Protection                   Shielding top managers from blame (legal cover, little impact)
+
+Most programmes blend these, but they only work with an ethical culture. Codes work depending on how they're
+written (clear, realistic), supported (leaders, training) and enforced (for everyone, with reporting and sanctions).
+Following through matters more than the code itself (Treviño et al. 1999). Performance is assessed through social
+accounting and the materiality matrix (high stakeholder importance + high business impact = a material issue).
+  📌 PPI IN THE UK
+  Loan insurance costing up to 50% of the loan, paying out only 15% of income, mis-sold under sales targets; banks
+  refunded £38.3bn. Incentives beat the code.
+
+
+12.2 Leadership (virtue ethics)
+Leaders set the ethical tone because they are role models, steer the company, reward or punish behaviour and
+set the culture (Milgram shows the power of authority). Virtuous leadership traits: respect, accountability, service,
+honesty, justice, community. A code loses credibility when leaders ignore it.
+
+  📌 DARA KHOSROWSHAHI (UBER)
+  In his first months as CEO he replaced 80% of the top-tier executives, 70% of the second tier and 40% of the third:
+  changing the culture by changing the leaders.
+
+
+12.3 Reporting channels
+Line managers, ethics hotlines, anonymous online tools, an ombudsperson. EU Whistleblower Directive
+(2019/1937): organisations with 50+ employees must have internal channels, acknowledge reports within 7 days,
+give feedback within 3 months, and retaliation is prohibited. Without trusted channels people stay silent
+(muteness, bystander effect) or go straight to the media.
+
+12.4 Enforcement and organisational accountability
+Apply rules consistently, including to senior people and star performers · fair investigations (procedural justice) ·
+proportionate sanctions (retributive justice) · no retaliation · incentives that don't reward cutting corners · board
+oversight and transparent reporting.
+
+
+
+
+                                           CSR & Business Ethics · Exam Study Guide 2026 — page 34 / 37
+⚠️ REMEMBER
+More CSR policy and reporting ≠ more CSR practice or less irresponsibility (Jackson & Bartosch 2016). Organisations
+don't decide, people do: label decisions and actions, not companies. Stop, reflect, then act.
+
+
+
+
+                                      CSR & Business Ethics · Exam Study Guide 2026 — page 35 / 37
+     ★              Case keyword finder
+                    If the case says… think…
+
+
+
+If the case says…                                                         Think…
+
+"legal, but…" / complies with local law                                   Ethics vs law; Carroll's legal vs ethical layers (1.3, 1.7)
+"bolted on" donations after a scandal                                     Traditional CSR (1.6)
+NGO triggers customers, investors, regulators                             Network view of stakeholders (2.1)
+"legitimacy + urgency, no power"                                          Dependent stakeholder (2.3)
+shareholders approve a social project                                     Consistent with Friedman (2.4)
+"knows it's wrong but stays silent"                                       Rest: behaviour stage fails (3.2)
+"harm occurs decades later"                                               Jones: low temporal immediacy (3.2)
+"headcount optimisation", euphemisms                                      Moral framing / muteness (3.2)
+goes along with a wrong group answer                                      Asch conformity (3.3)
+"followed the boss's orders"                                              Milgram, agentic state (3.4)
+"refuses because it violates a duty"                                      Kant / deontology (4.6)
+"greatest total benefit"                                                  Utilitarianism (4.5)
+"helps others only because it pays"                                       Enlightened egoism (4.4)
+"least advantaged", "behind a veil"                                       Rawls (4.9)
+"character, integrity, courage"                                           Virtue ethics (4.10)
+"relationships, empathy"                                                  Ethics of care (4.10)
+"CEO's prestige", executives investigate themselves                       Agency problem (5.3)
+"excludes child labour / tobacco"                                         Negative screening (5.1)
+trading on unpublished takeover news                                      Insider trading (5.4)
+retained passport, recruitment debt                                       Modern slavery (6.8)
+neutral rule that hurts one group                                         Indirect discrimination (6.5)
+"let the buyer beware"                                                    Caveat emptor (7.2)
+product that looks like candy                                             Product safety (7.3)
+hidden cancel button                                                      Consumer sovereignty: choice (7.9)
+"completely sustainable" based on packaging                               Greenwashing / deception (7.7)
+no bank branch, app-only access                                           Consumer exclusion (7.5)
+free holiday from a supplier                                              Gift vs bribe: intent, effect, perception (8.2)
+"Tier 3 supplier, no contract"                                            Supply chain responsibility (8.4)
+exports e-waste to avoid costs                                            Downstream irresponsibility (8.4)
+"all permits but community opposes"                                       Social licence to operate (9.2)
+blockade of a site, no violence                                           Non-violent direct action (9.3)
+
+
+
+                                          CSR & Business Ethics · Exam Study Guide 2026 — page 36 / 37
+from poor to wealthy customers                                             Mission drift (9.4)
+experts and ex-officials argue against rules                               Lobbying (10.2)
+carbon permits, sugar tax                                                  Market-based instruments (10.3)
+paying to write the law                                                    State capture (10.4)
+code of ethics but sales-only bonuses                                      Misaligned incentives (12.1)
+report acknowledged in 7 days                                              EU Whistleblower Directive (12.3)
+
+🎯 EXAM TIP
+MCQ technique: read the last sentence of the case first (it names the lens). Eliminate extreme options ("always",
+"never", "eliminates all"). If two options look right, pick the one tied to the stated rationale.
+
+
+
+
+                                           CSR & Business Ethics · Exam Study Guide 2026 — page 37 / 37
+
